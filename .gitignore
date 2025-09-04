@@ -1,0 +1,94 @@
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.egg
+build/
+dist/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+############################
+# Virtual environments
+############################
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+############################
+# Testing and coverage
+############################
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+############################
+# Notebooks and checkpoints
+############################
+.ipynb_checkpoints/
+
+############################
+# IDE / Editors
+############################
+.vscode/
+.idea/
+*.code-workspace
+
+############################
+# OS files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Logs and outputs
+############################
+logs/
+*.log
+outputs/
+
+############################
+# Hugging Face / Transformers caches (local project only)
+############################
+.cache/
+cache/
+hf_cache/
+huggingface/
+models/
+checkpoints/
+
+############################
+# Large model artifacts
+############################
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+tokenizer.json
+
+############################
+# Datasets (keep JSON; ignore large tabular/text formats)
+############################
+*.parquet
+*.csv
+*.tsv
+*.jsonl
+

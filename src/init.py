@@ -1,0 +1,1 @@
+/home/birainy-ai/Desktop/LLM/Qwen3/text-generation-14b-birainy

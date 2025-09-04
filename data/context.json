@@ -1,0 +1,65 @@
+{
+    "şirkət": "XəzərTex",
+    "hesabat": { "dövr": { "il": 2025, "rüb": "Q2" }, "valyuta": "AZN", "mənbə": "test üçün uydurma məlumat" },
+    "satışlar": {
+      "ümumi_gəlir_azn": 1250000,
+      "illik_artım_%": 18.4,
+      "aylıq_gəlir": [
+        { "ay": "2025-04", "gəlir_azn": 380000 },
+        { "ay": "2025-05", "gəlir_azn": 410000 },
+        { "ay": "2025-06", "gəlir_azn": 460000 }
+      ],
+      "kanallar": [
+        { "ad": "Onlayn", "gəlir_azn": 720000, "konversiya_%": 3.9 },
+        { "ad": "Tərəfdaş", "gəlir_azn": 330000, "konversiya_%": 2.2 },
+        { "ad": "Birbaşa satış", "gəlir_azn": 200000, "konversiya_%": 4.6 }
+      ],
+      "məhsullar": [
+        { "ad": "SmartSensor", "vahid_sayı": 18500, "orta_qiymət_azn": 42.5, "gəlir_azn": 786250, "brut_marja_%": 57.2 },
+        { "ad": "CloudSync", "vahid_sayı": 4200, "orta_qiymət_azn": 95.0, "gəlir_azn": 399000, "brut_marja_%": 62.1 },
+        { "ad": "DataGuard", "vahid_sayı": 1600, "orta_qiymət_azn": 43.5, "gəlir_azn": 69600, "brut_marja_%": 49.8 }
+      ],
+      "regionlar": [
+        { "ad": "Bakı", "gəlir_azn": 760000, "müştəri_sayı": 12800 },
+        { "ad": "Gəncə", "gəlir_azn": 180000, "müştəri_sayı": 3100 },
+        { "ad": "Sumqayıt", "gəlir_azn": 145000, "müştəri_sayı": 2600 },
+        { "ad": "Naxçıvan", "gəlir_azn": 110000, "müştəri_sayı": 1700 }
+      ]
+    },
+    "müştəri": {
+      "MAU": 54000,
+      "ARPU_azn": 19.6,
+      "churn_%": 3.2,
+      "NPS": 47,
+      "dil_paylanması": { "az": 0.82, "ru": 0.12, "en": 0.06 },
+      "seqmentlər": [
+        { "ad": "SMB", "pay_%": 61.0 },
+        { "ad": "Enterprise", "pay_%": 27.5 },
+        { "ad": "Fərdi", "pay_%": 11.5 }
+      ]
+    },
+    "maliyyə": {
+      "xərclər": { "R&D": 210000, "satış_marketinq": 265000, "əməliyyat": 295000 },
+      "mənfəət_azn": 480000,
+      "EBITDA_marja_%": 21.4,
+      "nağd_pul_azn": 630000
+    },
+    "marketinq": {
+      "kampaniyalar": [
+        { "ad": "Q2-BrandLift", "büdcə_azn": 90000, "CPC_azn": 0.42, "CTR_%": 2.6, "kanal": "Meta" },
+        { "ad": "Search-Max", "büdcə_azn": 65000, "CPC_azn": 0.55, "CTR_%": 3.4, "kanal": "Google" }
+      ],
+      "MQL_sayı": 4200,
+      "SQL_sayı": 980
+    },
+    "dəstək": {
+      "bilet_sayı": 3200,
+      "orta_cavab_vaxtı_saniyə": 42,
+      "həll_etmə_dərəcəsi_%": 91.7,
+      "əsas_mövzular": ["hesab-faktura", "şifrə bərpası", "texniki inteqrasiya"]
+    },
+    "proqnoz": {
+      "Q3": { "gəlir_azn": 1325000, "planlanan_marja_%": 59.0, "risklər": ["təchizat gecikmələri", "valyuta məzənnəsi", "sezonsallıq"] }
+    },
+    "meta": { "yaradılma_tarixi": "2025-08-28", "versiya": 1 }
+  }
